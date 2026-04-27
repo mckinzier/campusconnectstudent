@@ -1,0 +1,90 @@
+/* GENERAL */
+body {
+    background: linear-gradient(to bottom, #1e1e1e, #2b2b2b);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* FEATURE CARDS */
+.feature-card .card {
+    border-radius: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* WEATHER CARD */
+.weather-card {
+    background: #2f2f2f;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* CURRENT TEMP */
+.current {
+    font-size: 64px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.unit {
+    font-size: 20px;
+    margin-left: 8px;
+    color: #bbb;
+}
+
+#condition {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* FORECAST */
+.forecast-row {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.forecast-day {
+    background: #3a3a3a;
+    padding: 12px;
+    border-radius: 14px;
+    text-align: center;
+    min-width: 80px;
+}
+
+.forecast-day img {
+    margin: 5px 0;
+}
+
+/* JOKES */
+.joke-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.joke-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        padding: 1em;
+    }
+
+    .current {
+        font-size: 48px;
+    }
+}
